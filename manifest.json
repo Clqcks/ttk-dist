@@ -1,0 +1,16 @@
+{
+  "name": "ttk",
+  "version": "0.1.0",
+  "tier": "free",
+  "builtAt": "2026-12-12T20:08:48Z",
+  "bundles": {
+    "free": {
+      "file": "ttk.lua",
+      "sha256": "71cbcafe72056fb760e5dee3c70f203493e3f8539016e6ba97d236acf2f1e009",
+      "bytes": 14956,
+      "modules": [
+        "esp"
+      ]
+    }
+  }
+}
